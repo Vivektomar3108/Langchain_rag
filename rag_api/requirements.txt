@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]==0.40.0
+python-multipart
+python-dotenv==1.2.1
+pydantic==2.12.5
+streamlit==1.40.2
+requests==2.32.3
+
+langchain==1.2.6
+langchain-google-genai==4.2.0
+langchain-core==1.2.7
+langchain-community==0.4.1
+langchain-text-splitters==1.1.0
+
+chromadb==1.4.1
+docx2txt==0.9
+pypdf
